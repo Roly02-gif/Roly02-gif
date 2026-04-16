@@ -12,7 +12,7 @@ Software Development Engineer with experience in building scalable systems using
 
 * Distributed Multiplayer Game (Rust, Python)
 * Domain-Specific Language (DSL)
-* Backend Systems (Django, NestJS)
+* Backend Systems (Django, Spring Boot, NestJS)
 
 ## 🧠 Currently focusing on
 
