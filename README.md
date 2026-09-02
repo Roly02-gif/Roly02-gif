@@ -1,6 +1,6 @@
 # Hi, I'm Roland 👋
 
-Software Development Engineer with experience in building scalable systems using Java, Python, and modern backend frameworks.
+Software Development Engineer with experience in building scalable systems using Python, Java, and modern backend frameworks.
 
 ## 🔧 What I work on
 
@@ -10,9 +10,9 @@ Software Development Engineer with experience in building scalable systems using
 
 ## 🚀 Featured Projects
 
+* Backend Systems (Django, Spring Boot, NestJS)
 * Distributed Multiplayer Game (Rust, Python)
 * Domain-Specific Language (DSL)
-* Backend Systems (Django, Spring Boot, NestJS)
 
 ## 🧠 Currently focusing on
 
