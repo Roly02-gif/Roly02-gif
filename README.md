@@ -1,25 +1,30 @@
 # Hi, I'm Roland 👋
 
-Software Development Engineer with experience in building scalable systems using Python, Java, and modern backend frameworks.
+**Software Engineer | AI & Machine Learning**
 
-## 🔧 What I work on
+I'm a software engineer with a background in backend development and distributed systems, currently specializing in Artificial Intelligence, Machine Learning, and Multimodal AI at Télécom Paris.
 
-* Distributed systems and real-time applications
-* Backend APIs and data-driven systems
-* Problem solving and algorithmic challenges
+I enjoy building software systems, exploring intelligent solutions, and applying machine learning to real-world problems.
 
-## 🚀 Featured Projects
+## 🧠 Areas of Interest
 
-* Backend Systems (Django, Spring Boot, NestJS)
-* Distributed Multiplayer Game (Rust, Python)
-* Domain-Specific Language (DSL)
+- Machine Learning & Deep Learning
+- Applied AI Research
+- GenAI
+- Backend Engineering & Distributed Systems
+- Software Architecture and System Design
 
-## 🧠 Currently focusing on
+## 🛠️ Technologies & Tools
 
-* Data Structures & Algorithms
-* Scalable system design
+**AI / Data:** Machine Learning, Deep Learning, NLP, Data Science
 
-## 📫 Contact
+**Languages:** Python, Java, TypeScript, SQL
 
-* LinkedIn: www.linkedin.com/in/roland-koffi-swe
-* Email: [rolandkoffi170@gmail.com](mailto:rolandkoffi170@gmail.com)
+**Backend:** Django, Django REST Framework, Spring Boot, NestJS
+
+**Infrastructure & Tools:** Docker, PostgreSQL, Git, Linux
+
+## 📫 Let's Connect
+
+- **LinkedIn:** [Roland Koffi](https://www.linkedin.com/in/roland-koffi-swe)
+- **Email:** [rolandkoffi170@gmail.com](mailto:rolandkoffi170@gmail.com)
